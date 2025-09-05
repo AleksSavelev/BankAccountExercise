@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "wGNi2XIYHto=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\v-alsavelev\\Downloads\\C# BankAccountExercise111\\BankAccountExercise\\BankAccountProject\\BankAccountProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\v-alsavelev\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\v-alsavelev\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\v-alsavelev\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\v-alsavelev\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
